@@ -1,0 +1,9 @@
+measure_code,measure_family,measure_name,score_type,higher_is_better
+I_006_01_SIR,Pressure Ulcer,Pressure ulcer standardized infection ratio,SIR,FALSE
+I_006_01_COMP_PERF,Pressure Ulcer,Pressure ulcer vs national benchmark,COMP_PERF,FALSE
+I_015_01_SIR,Falls,Falls with major injury SIR,SIR,FALSE
+I_015_01_COMP_PERF,Falls,Falls vs national benchmark,COMP_PERF,FALSE
+I_019_02_DTC_RS_RATE,Discharge to Community,Risk-standardized DTC rate (%),OBS_RATE,TRUE
+I_019_02_DTC_COMP_PERF,Discharge to Community,DTC vs national rate,COMP_PERF,TRUE
+I_017_01_PPR_PD_OBS_RATE,Readmissions,Potentially preventable readmission observed rate (%),OBS_RATE,FALSE
+I_017_01_PPR_PD_COMP_PERF,Readmissions,PPR vs national rate,COMP_PERF,FALSE

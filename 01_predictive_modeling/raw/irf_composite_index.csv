@@ -1,0 +1,261 @@
+ccn,provider_name,city,state,cms_region,pu_score,falls_score,dtc_score,ppr_score,measures_evaluable,composite_score,benchmark_status,composite_score_measures,Negative Score Count
+52T087,Gundersen Lutheran Medical Center Inc,La Crosse,WI,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+153030,Select Medical Rehabilitation Hospital At Lutheran,Fort Wayne,IN,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+14T223,Advocate Lutheran General Hospital,Park Ridge,IL,5,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+393027,Encompass Health Rehab Hospital Of Harmarville,Pittsburgh,PA,3,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+36T172,Mercy Regional Medical Center,Lorain,OH,5,0,0,-1,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+42T087,Roper Rehabilitation Hospital,Charleston,SC,4,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+22TA47,Whittier Rehabilitation Hospital - Bradford,Bradford,MA,1,0,0,-1,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+23T165,Ascension St John Hospital,Detroit,MI,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+33T005,Kaleida Health,Buffalo,NY,2,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+11T035,Wellstar Kennestone Inpatient Rehab,Marietta,GA,4,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+263032,Mercy Rehabilitation Hospital Springfield,Springfield,MO,7,0,0,-1,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+39T327,Wellspan Surgery And Rehabilitation Hospital,York,PA,3,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+14T065,Adventist La Grange Memorial Hospital,La Grange,IL,5,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+13032,Encompass Health Rehabilitation Hospital Gadsden,Gadsden,AL,4,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+153028,Rehabilitation Hospital Of Indiana Inc,Indianapolis,IN,5,0,0,-1,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+673052,Encompass Health Rehabilitation Hospital The Vinta,Houston,TX,6,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+13025,Encompass Health Lakeshore Rehabilitation Hospital,Birmingham,AL,4,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+05T008,California Pacific Regional Rehabilitation Center,San Francisco,CA,9,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+33T101,Nyp - Weill Cornell Medical Center,New York,NY,2,0,0,-1,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+453057,Encompass Health Rehabilitation Hospital Of Midlan,Midland,TX,6,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+193099,Ochsner Rehabilitation Hospital,Jefferson,LA,6,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+303026,Northeast Rehabilitation Hospital,Salem,NH,1,0,0,-1,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+223030,Encompass Health Rehab Hospital Of Western Mass,Ludlow,MA,1,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+50T079,Multicare Good Samaritan Hospital,Puyallup,WA,10,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+393040,Encompass Health Rehabilitation Hospital Of Altoon,Altoona,PA,3,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+06T023,St. Marys Hospital And Medical Center Inc,Grand Junction,CO,8,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+44T006,Skyline Rehab Center,Nashville,TN,4,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+673046,Baylor Institute For Rehabilitation At Frisco,Frisco,TX,6,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+673039,Encompass Health Rehabilitation Hospital Of Abilen,Abilene,TX,6,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+423032,Encompass Health Rehab Hospital Of Bluffton,Bluffton,SC,4,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+33T394,Uhs Hospitals,Binghamton,NY,2,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+503026,Chi Franciscan Rehabilitation Hospital,Tacoma,WA,10,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+51T022,Charleston Area Med Cntr,Charleston,WV,3,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+01T113,Mobile Infirmary,Mobile,AL,4,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+673075,Pam Health Rehabilitation Hospital Of El Paso,El Paso,TX,6,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+103032,Encompass Health Rehab Hospital Of Treasure Coast,Vero Beach,FL,4,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+13031,Encompass Health Rehabilitation Hospital Of Shelby,Pelham,AL,4,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+673078,"Shannon Rehabilitation Hospital, An Affiliate Of E",San Angelo,TX,6,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+11T198,Wellstar N Fulton Hospital,Roswell,GA,4,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+313036,Encompass Health Rehab Hospital Of Vineland,Vineland,NJ,2,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+393055,St Mary Rehabilitation Hospital,Langhorne,PA,3,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+33044,Dignity Health East Valley Rehabilitation Hospital,Gilbert,AZ,9,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+23T130,Beaumont - Royal Oak,Royal Oak,MI,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+37T001,Hillcrest Kaiser Rehabilitation Center,Tulsa,OK,6,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+323032,"Rehabilitation Hospital Of Southern New Mexico,Inc",Las Cruces,NM,6,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+673034,Encompass Health Rehabilitation Hospital Vision Pa,Shenandoah,TX,6,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+293026,Encompass Health Rehabilitation Hospital Of Lv,Las Vegas,NV,9,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+14TA13,Greater Peoria Specialty Hospital,Peoria,IL,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+05T043,Alta Bates Summit Medical Center,Oakland,CA,9,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+15T048,Reid Hospital And Health Care Services,Richmond,IN,5,0,0,-1,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+53046,Uc Davis Rehabilitation Hospital,Sacramento,CA,9,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+53040,Encompass Health Rehabilitation Hospital Of Modest,Modesto,CA,9,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+15T021,Parkview Hospital,Fort Wayne,IN,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+173025,"Kansas Rehabilitation Hospital, A Joint Venture Of",Topeka,KS,7,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+673050,Encompass Health Rehabilitation Hospital Of Cypres,Houston,TX,6,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+183028,Encompass Health Rehabilitation Hospital Of Lakevi,Elizabethtown,KY,4,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+14T013,Carle Health Proctor Hospital,Peoria,IL,5,0,0,-1,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+46T005,Ogden Regional Medical Center,Ogden,UT,8,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+673059,"Laredo Rehabilitation Hospital, Llc",Laredo,TX,6,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+36T068,Flower Rehabilitation Center,Sylvania,OH,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+45T229,Hendrick Center For Rehabilitation,Abilene,TX,6,0,0,-1,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+223032,Spaulding Rehabilitation Hospital - Cape Cod,East Sandwich,MA,1,0,0,-1,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+393047,Geisinger Encompass Health Rehabilitation Hospital,Danville,PA,3,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+363041,Trihealth Rehabilitation Hospital Llc,Cincinnati,OH,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+01T033,Spain Rehabilitation Center,Birmingham,AL,4,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+23T270,Beaumont Taylor,Taylor,MI,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+363035,Summa Rehab Hospital,Akron,OH,5,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+673044,Encompass Health Rehabilitation Hospital Of The Mi,Bedford,TX,6,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+143032,The Quad Cities Rehabilitation Institute,Moline,IL,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+15T002,Methodist Northlake,Gary,IN,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+41T006,Newport Hospital,Newport,RI,1,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+713029,Shreveport Rehabilitation Hospital Llc,Shreveport,LA,6,0,0,-1,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+523032,Clearsky Rehabilitation Hospital Of Kenosha,Kenosha,WI,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+133028,Saint Alphonsus Regional Rehabilitation Hospital,Boise,ID,10,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+28T081,Immanuel Rehabilitation Institute,Omaha,NE,7,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+10T006,Orlando Regional Rehab Institute,Orlando,FL,4,0,0,-1,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+17T040,Kansas University Rehab,Kansas City,KS,7,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+25T078,Forrest General Hospital,Hattiesburg,MS,4,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+23T038,Corewell Health Grand Rapids Rehabilitation Unit,Grand Rapids,MI,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+16T045,St. Lukes Hospital,Cedar Rapids,IA,7,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+153047,"Rehabilitation Hospital Of Northern Indiana, Llc",Mishawaka,IN,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+673079,Encompass Health Rehabilitation Hospital Of Waco,Robinson,TX,6,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+673048,Texas Rehabilitation Hospital,Fort Worth,TX,6,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+103067,Uf Health Rehabilitation Hospital - Jacksonville,Jacksonville,FL,4,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+673056,Pam Rehabilitation Hospital Of Victoria,Victoria,TX,6,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+05T396,Cottage Rehabilitation Hospital,Santa Barbara,CA,9,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+673067,Pam Rehabilitation Hospital Of Corpus Christi,Corpus Christi,TX,6,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+52T138,Aurora Health Care Metro Inc,Milwaukee,WI,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+43037,Mercy Rehabilitation Hospital,Fort Smith,AR,6,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+163027,Iowa Health Network Rehabilitation Hospital,Coralville,IA,7,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+39T032,Allegheny Valley Hospital,Natrona Heights,PA,3,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+45T015,Parkland Health Hospital Sys,Dallas,TX,6,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+493028,Encompass Health Rehab Hospital Of Richmond,Richmond,VA,3,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+63039,Pam Health Rehabilitation Hospital Of Greeley,Greeley,CO,8,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+103040,Encompass Health Rehabilitation Hospital Of Panama,Panama City,FL,4,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+24T057,Abbott Northwestern Hospital,Minneapolis,MN,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+24T036,St Cloud Hospital Inpatient Rehabilitation Unit,St. Cloud,MN,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+16T082,Younker Rehabilitation,Des Moines,IA,7,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+05T060,Leon S Peters Rehabilation,Fresno,CA,9,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+36T085,Ohio State University Hospital,Columbus,OH,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+33034,"Yuma Rehabilitation Hospital,An Affiliation Of Enc",Yuma,AZ,9,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+14T191,Ingalls Memorial Hospital,Harvey,IL,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+43T016,Avera Mckennan Rehabilitation Unit,Sioux Falls,SD,8,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+53032,San Joaquin Valley Rehabilitation Hosp,Fresno,CA,9,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+373034,Ascension St John Rehab Hospital Of Broken Arrow,Broken Arrow,OK,6,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+19T176,Tulane Inpatient Rehab Center,New Orleans,LA,6,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+443029,Encompass Health Rehabilitiation Hospital Of Memph,Memphis,TN,4,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+393056,Helen M Simpson Rehabilitation Hospital,Harrisburg,PA,3,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+63037,Pam Health Rehabilitation Hospital Of Westminster,Westminster,CO,8,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+393035,"Good Shepherd Rehabilitation Hospital, The",Center Valley,PA,3,0,0,-1,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+143028,Van Matre Encompass Health Rehabilitation Institut,Rockford,IL,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+34T141,New Hanover Regional Medical Center Rehabilitation,Wilmington,NC,4,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+673070,South Plains Rehabilitation Hospital An Affiliate,Lubbock,TX,6,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+153045,Powers Health Rehabilitation Center,Crown Point,IN,5,0,0,-1,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+10T173,Florida Hospital Tampa,Tampa,FL,4,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+673032,Encompass Health Rehabilitation Hospital Of Round,Round Rock,TX,6,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+33T285,Univ Of Rochester Medical Ctr,Rochester,NY,2,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+33025,Encompass Health Rehab Hospital Of Scottsdale,Scottsdale,AZ,9,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+33040,Dignity Health East Valley Rehabilitation Hospital,Chandler,AZ,9,0,0,1,0,4,1,Fully Benchmarkable,Above Benchmark,0
+143025,Schwab Rehabilitation Hospital,Chicago,IL,5,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+45T352,Hunt Memorial Hospital Distric,Greenville,TX,6,0,0,0,0,4,0,Fully Benchmarkable,At Benchmark,0
+263028,"The Rehabilitation Institute Of St. Louis, An Affi",Saint Louis,MO,7,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+393038,Magee Rehabilitation Hospital,Philadelphia,PA,3,0,1,-1,0,4,0,Fully Benchmarkable,At Benchmark,1
+33028,Encompass Health Rehabilitation Institute Of Tucso,Tucson,AZ,9,0,1,1,0,4,2,Fully Benchmarkable,Above Benchmark,0
+313025,Kessler Rehab Center,West Orange,NJ,2,0,1,-1,0,4,0,Fully Benchmarkable,At Benchmark,1
+443039,Patricia Neal Rehabilitation Hospital,Knoxville,TN,4,0,1,1,0,4,2,Fully Benchmarkable,Above Benchmark,0
+33038,"Globalrehab - Scottsdale, Llc",Scottsdale,AZ,9,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+103054,Rehabilitation Hospital Of Naples,Naples,FL,4,0,1,1,0,4,2,Fully Benchmarkable,Above Benchmark,0
+263031,Ssm Health Rehabilitation Hospital,Richmond Heights,MO,7,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+113029,Atrium Health Navicent Rehabilitation Hospital,Macon,GA,4,0,1,-1,0,4,0,Fully Benchmarkable,At Benchmark,1
+05T038,Santa Clara Valley Medical Center,San Jose,CA,9,0,1,1,0,4,2,Fully Benchmarkable,Above Benchmark,0
+103051,Tampa General Rehabilitation Hospital,Tampa,FL,4,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+443027,"Rehabilitation Hospital Of Kingsport, A Joint Vent",Kingsport,TN,4,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+183030,Gateway Rehabilitation Hospital,Florence,KY,4,0,1,-1,0,4,0,Fully Benchmarkable,At Benchmark,1
+423033,Tidelands Health Rehabilitation Hospitals,Murrells Inlet,SC,4,0,1,1,0,4,2,Fully Benchmarkable,Above Benchmark,0
+173032,Rehabilitation Hospital Of Overland Park,Overland Park,KS,7,0,1,-1,0,4,0,Fully Benchmarkable,At Benchmark,1
+113033,Encompass Health Rehab Hospital Of Savannah,Savannah,GA,4,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+45T617,Clear Lake Regional Medical Center,Webster,TX,6,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+10T087,Sarasota Memorial Hospital,Sarasota,FL,4,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+363037,Ohiohealth Rehabilitation Hospital,Columbus,OH,5,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+33029,Encompass Health Rehabilitation Hospital Of Northw,Tucson,AZ,9,0,-1,0,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+363036,University Hospitals Rehabilitation Hospital,Beachwood,OH,5,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+14T258,Alexian Brothers Medical Center,Elk Grove Village,IL,5,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+33037,Encompass Health Rehabilitation Hospital Of East V,Mesa,AZ,9,0,1,1,0,4,2,Fully Benchmarkable,Above Benchmark,0
+63030,Encompass Health Rehabilitation Hospital Of Co Spg,Colorado Springs,CO,8,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+33042,Banner Rehabilitation Hospital-West,Peoria,AZ,9,0,1,1,0,4,2,Fully Benchmarkable,Above Benchmark,0
+33T406,Sunnyview Hospital And Rehabilitation,Schenectady,NY,2,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+23T070,Mary Free Bed At Covenant,Saginaw,MI,5,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+343026,Carolinas Rehabilitation,Charlotte,NC,4,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+46T009,University Of Utah Hospitals And Clinics,Salt Lake City,UT,8,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+10T038,Memorial Rehabilitation Institute,Hollywood,FL,4,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+363038,Cleveland Clinic Rehabilitation Hospitals Llc,Avon,OH,5,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+183026,Cardinal Hill Rehabilitation Hospital,Lexington,KY,4,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+45T431,St Davids Medical Center,Austin,TX,6,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+123025,Rehabilitation Hospital Of The Pacific,Honolulu,HI,9,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+263034,Mercy Rehabilitation Hospital South,Saint Louis,MO,7,0,1,1,0,4,2,Fully Benchmarkable,Above Benchmark,0
+05T782,Casa Colina Hosp For Rehab Medicine,Pomona,CA,9,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+63034,Encompass Health Rehab Hospital Of Littleton,Littleton,CO,8,0,1,1,0,4,2,Fully Benchmarkable,Above Benchmark,0
+28TA03,Madonna Rehabilitation Specialty Hospital Omaha,Omaha,NE,7,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+34T040,Pitt County Memorial Hospital,Greenville,NC,4,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+93025,Medstar National Rehabilitation Hospital,Washington,DC,3,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+49T122,Inova Rehab Center@Inova Mount Vernon Hospital,Alexandria,VA,3,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+39T133,Lehigh Valley Hospital,Allentown,PA,3,0,1,1,0,4,2,Fully Benchmarkable,Above Benchmark,0
+143027,Marianjoy Rehabilitation Center,Wheaton,IL,5,0,1,-1,0,4,0,Fully Benchmarkable,At Benchmark,1
+313032,"Kessler Institute For Rehabilitation,Inc",Marlton,NJ,2,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+153043,Community Health Network Rehabilitation Hospital,Indianapolis,IN,5,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+263027,Rusk Rehabilitation Ctr,Columbia,MO,7,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+01T092,Dch Rehabilitation Center,Tuscaloosa,AL,4,0,1,-1,0,4,0,Fully Benchmarkable,At Benchmark,1
+31T108,Jfk Johnson Rehab Institute,Edison,NJ,2,0,1,-1,0,4,0,Fully Benchmarkable,At Benchmark,1
+393053,Penn State Health Rehabilitation Hospital,Hummelstown,PA,3,0,1,-1,0,4,0,Fully Benchmarkable,At Benchmark,1
+05T717,Lac/Rancho Los Amigos National Med Ctr,Downey,CA,9,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+313029,Encompass Health Rehab Hospital Of Toms River,Toms River,NJ,2,0,1,1,0,4,2,Fully Benchmarkable,Above Benchmark,0
+45T651,Medical Center Of Plano,Plano,TX,6,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+223029,"Fairlawn Rehab Hosp, An Affiliate Of Encompass Hlt",Worcester,MA,1,0,1,1,0,4,2,Fully Benchmarkable,Above Benchmark,0
+53031,Encompass Health Rehabilitaton Hospital Of Bakers,Bakersfield,CA,9,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+183027,Encompass Health Rehabilitation Hospital Of Northe,Edgewood,KY,4,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+37T106,Integris Southwest Medical Center,Oklahoma City,OK,6,0,1,-1,0,4,0,Fully Benchmarkable,At Benchmark,1
+283025,Madonna Rehabilitation Hospital Lincoln,Lincoln,NE,7,0,1,0,0,4,1,Fully Benchmarkable,Above Benchmark,0
+103044,Encompass Health Rehab Hospital An Affiliate Of Ma,Stuart,FL,4,0,0,1,-1,4,0,Fully Benchmarkable,At Benchmark,1
+223034,Spaulding Rehabilitation Hospital,Charlestown,MA,1,0,1,-1,1,4,1,Fully Benchmarkable,Above Benchmark,1
+113036,Rehabilitation Hospital Of Columbus,Columbus,GA,4,0,0,1,-1,4,0,Fully Benchmarkable,At Benchmark,1
+17T185,Saint Lukes South Hospital,Overland Park,KS,7,0,1,0,1,4,2,Fully Benchmarkable,Above Benchmark,0
+33T246,St Charles Hospital,Port Jefferson,NY,2,0,0,-1,1,4,0,Fully Benchmarkable,At Benchmark,1
+303027,Encompass Health Rehabilitation Hospital Of Concor,Concord,NH,1,0,0,0,-1,4,-1,Fully Benchmarkable,Below Benchmark,1
+453036,Baylor Scott & White Institute For Rehabilitation,Dallas,TX,6,0,1,0,1,4,2,Fully Benchmarkable,Above Benchmark,0
+673063,Trustpoint Rehab Hospital Of Lubbock,Lubbock,TX,6,0,0,0,1,4,1,Fully Benchmarkable,Above Benchmark,0
+713028,Encompass Health Rehabilitation Hospital Of Shreve,Shreveport,LA,6,0,0,0,-1,4,-1,Fully Benchmarkable,Below Benchmark,1
+39T142,Moss Rehab,Elkins Park,PA,3,0,1,-1,1,4,1,Fully Benchmarkable,Above Benchmark,1
+493036,Sheltering Arms Institute,Richmond,VA,3,0,1,0,1,4,2,Fully Benchmarkable,Above Benchmark,0
+103033,Encompass Health Rehabilitation Hospital Of Tallah,Tallahassee,FL,4,0,0,1,-1,4,0,Fully Benchmarkable,At Benchmark,1
+13028,Encompass Rehabilitation Hospital Of Montgomery,Montgomery,AL,4,0,1,0,-1,4,0,Fully Benchmarkable,At Benchmark,1
+223026,Encompass Health Rehabilitation Hosp Of New Englan,Woburn,MA,1,0,0,1,-1,4,0,Fully Benchmarkable,At Benchmark,1
+493032,Encompass Health Rehab Hospital Of Fredericksburg,Fredericksburg,VA,3,0,1,0,-1,4,0,Fully Benchmarkable,At Benchmark,1
+29T039,Mountainview Hospital,Las Vegas,NV,9,0,1,0,-1,4,0,Fully Benchmarkable,At Benchmark,1
+213030,Rehabilitation Hospital Of Bowie,Bowie,MD,3,0,0,1,-1,4,0,Fully Benchmarkable,At Benchmark,1
+193031,Encompass Health Rehabilitation Hospital Of Alexan,Alexandria,LA,6,0,0,-1,-1,4,-2,Fully Benchmarkable,Below Benchmark,2
+103045,Encompass Health Rehabilitation Hospital Of Altamo,Altamonte Springs,FL,4,0,1,0,-1,4,0,Fully Benchmarkable,At Benchmark,1
+223027,Encompass Health Braintree Hospital Of Braintree,Braintree,MA,1,0,0,1,-1,4,0,Fully Benchmarkable,At Benchmark,1
+05T549,Los Robles Hospital Medical Center,Westlake Village,CA,9,0,0,1,1,4,2,Fully Benchmarkable,Above Benchmark,0
+43035,"Chi St Vincent Hs Rehab Hosp, A Part Of Encompass",Hot Springs,AR,6,0,0,1,-1,4,0,Fully Benchmarkable,At Benchmark,1
+453047,Encompass Health Rehabilitation Hospital Of Plano,Plano,TX,6,0,0,0,-1,4,-1,Fully Benchmarkable,Below Benchmark,1
+393031,Encompass Health Rehabilitation Hospital Of Mechan,Mechanicsburg,PA,3,0,0,1,-1,4,0,Fully Benchmarkable,At Benchmark,1
+333030,Burke Rehabilitation Hospital,White Plains,NY,2,0,0,-1,1,4,0,Fully Benchmarkable,At Benchmark,1
+513030,Encompass Health Rehab Hospital Of Morgantown,Morgantown,WV,3,0,1,1,-1,4,1,Fully Benchmarkable,Above Benchmark,1
+113032,Rehabilitation Hospital Of Newnan,Newnan,GA,4,0,1,1,-1,4,1,Fully Benchmarkable,Above Benchmark,1
+253027,"Encompass Health Rehabilitation Hospital, Partner",Gulfport,MS,4,0,0,1,-1,4,0,Fully Benchmarkable,At Benchmark,1
+443028,Vanderbilt Stallworth Rehab Hospital,Nashville,TN,4,0,0,0,1,4,1,Fully Benchmarkable,Above Benchmark,0
+13033,Rehabilitation Hospital Of Phenix City,Phenix City,AL,4,0,0,1,-1,4,0,Fully Benchmarkable,At Benchmark,1
+153025,Encompass Health Deaconess Rehabilitation Hospital,Newburgh,IN,5,0,0,0,-1,4,-1,Fully Benchmarkable,Below Benchmark,1
+513026,Encompass Health Rehab Hospital Of Princeton,Princeton,WV,3,0,0,1,-1,4,0,Fully Benchmarkable,At Benchmark,1
+323028,Lovelace Unm Rehabilitation Hospital,Albuquerque,NM,6,0,1,1,1,4,3,Fully Benchmarkable,Above Benchmark,0
+103028,Encompass Health Rehab Hospital Of Sunrise,Sunrise,FL,4,0,1,-1,-1,4,-1,Fully Benchmarkable,Below Benchmark,2
+343027,Novant Health Rehabilitation Hospital,Winston-Salem,NC,4,0,0,1,-1,4,0,Fully Benchmarkable,At Benchmark,1
+103034,Sea Pines Rehab Hosp Affiliate Of Encompass Health,Melbourne,FL,4,0,1,1,-1,4,1,Fully Benchmarkable,Above Benchmark,1
+52T177,Froedtert Bluemound Rehabilitation Hospital,Wauwatosa,WI,5,0,0,-1,1,4,0,Fully Benchmarkable,At Benchmark,1
+25T152,Mississippi Methodist Rehabilitation Center,Jackson,MS,4,0,1,-1,1,4,1,Fully Benchmarkable,Above Benchmark,1
+293034,Pam Rehabilitation Hospital Of Centennial Hills,Las Vegas,NV,9,0,0,-1,-1,4,-2,Fully Benchmarkable,Below Benchmark,2
+33T214,Rusk Rehabilitation,New York,NY,2,0,1,0,1,4,2,Fully Benchmarkable,Above Benchmark,0
+673061,Pam Rehabilitation Hospital Of Clear Lake,Webster,TX,6,0,1,0,-1,4,0,Fully Benchmarkable,At Benchmark,1
+103031,Encompass Health Rehab Hospital Of Sarasota,Sarasota,FL,4,0,1,1,-1,4,1,Fully Benchmarkable,Above Benchmark,1
+173026,Midamerica Rehabilitation Hospital,Overland Park,KS,7,0,1,0,-1,4,0,Fully Benchmarkable,At Benchmark,1
+453059,Encompass Health Rehabilitation Hosp Of The Woodla,Conroe,TX,6,0,0,1,-1,4,0,Fully Benchmarkable,At Benchmark,1
+393054,Lancaster Rehabilitation Hospital,Lancaster,PA,3,0,0,1,1,4,2,Fully Benchmarkable,Above Benchmark,0
+673071,Encompass Health Rehabilitation Hospital Of Katy,Katy,TX,6,0,0,1,-1,4,0,Fully Benchmarkable,At Benchmark,1
+10T022,Jackson Memorial Hospital,Miami,FL,4,0,0,0,1,4,1,Fully Benchmarkable,Above Benchmark,0
+513027,Encompass Health Rehab Hospital Of Parkersburg,Parkersburg,WV,3,0,0,0,-1,4,-1,Fully Benchmarkable,Below Benchmark,1
+443025,Siskin Hospital For Physical Rehabilitation,Chattanooga,TN,4,0,0,-1,1,4,0,Fully Benchmarkable,At Benchmark,1
+453040,Encompass Health Rehabilitation Hospital Of Arling,Arlington,TX,6,0,0,0,-1,4,-1,Fully Benchmarkable,Below Benchmark,1
+143026,Shirley Ryan Abilitylab,Chicago,IL,5,-1,1,0,0,4,0,Fully Benchmarkable,At Benchmark,1
+39T328,Upmc East,Monroeville,PA,3,-1,0,0,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+103039,Brooks Rehabilitation Hospital University Campus,Jacksonville,FL,4,1,1,-1,0,4,1,Fully Benchmarkable,Above Benchmark,1
+213029,Adventist Healthcare Rehabilitation At Rockville,Rockville,MD,3,-1,0,0,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+50T064,Harborview Medical Center,Seattle,WA,10,-1,0,-1,0,4,-2,Fully Benchmarkable,Below Benchmark,2
+43031,Chi St Vincent Sherwood Rehabilitation Hospital,Sherwood,AR,6,1,0,1,-1,4,1,Fully Benchmarkable,Above Benchmark,1
+393030,Allied Services Institute Of Rehabilitation,Scranton,PA,3,-1,0,1,0,4,0,Fully Benchmarkable,At Benchmark,1
+493033,Encompass Health Rehab Hospital Of Northern Va,Aldie,VA,3,-1,0,1,0,4,0,Fully Benchmarkable,At Benchmark,1
+23T259,Chelsea Community Hospital,Chelsea,MI,5,-1,0,0,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+373033,Mercy Rehabilitation Hospital Oklahoma City,Oklahoma City,OK,6,-1,0,0,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+503025,Providence St Luke'S Rehabilitation Medical Center,Spokane,WA,10,-1,0,1,0,4,0,Fully Benchmarkable,At Benchmark,1
+13029,Encompass Health Rehabilitation Hospital North Al,Huntsville,AL,4,-1,1,1,0,4,1,Fully Benchmarkable,Above Benchmark,1
+26T096,North Kansas City Hospital,North Kansas City,MO,7,-1,1,-1,-1,4,-2,Fully Benchmarkable,Below Benchmark,3
+453031,Encompass Health Rehabilitation Hospital Of San An,San Antonio,TX,6,-1,1,0,0,4,0,Fully Benchmarkable,At Benchmark,1
+34T047,North Carolina Baptist Hospitals,Winston Salem,NC,4,-1,0,0,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+443032,Encompass Health Rehabilitation Hospital Of Chatta,Chattanooga,TN,4,-1,0,1,0,4,0,Fully Benchmarkable,At Benchmark,1
+45T358,Houston Methodist Hospital,Houston,TX,6,-1,0,0,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+33T024,Mt Sinai Medical Center,New York,NY,2,-1,0,0,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+53039,"California Rehabilitation Institute, Llc",Los Angeles,CA,9,-1,1,1,1,4,2,Fully Benchmarkable,Above Benchmark,1
+45T101,Hillcrest Baptist Med Ctr,Waco,TX,6,-1,0,0,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+39T090,Western Pennsylvania Hospital,Pittsburgh,PA,3,-1,0,0,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+113031,Emory Rehabilitation Hospital,Atlanta,GA,4,-1,0,0,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+523027,Rehabilitation Hospital Of Wisconsin,Waukesha,WI,5,-1,0,1,0,4,0,Fully Benchmarkable,At Benchmark,1
+34T061,Unc Hospitals Inpatient Rehab,Chapel Hill,NC,4,-1,1,0,0,4,0,Fully Benchmarkable,At Benchmark,1
+343025,Carepartners Rehabilitation Hospital,Asheville,NC,4,-1,0,0,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+393045,Encompass Health Rehabilitation Hosp Of Sewickley,Sewickley,PA,3,-1,0,0,-1,4,-2,Fully Benchmarkable,Below Benchmark,2
+393025,Bryn Mawr Rehabilitation Hospital,Malvern,PA,3,-1,1,-1,1,4,0,Fully Benchmarkable,At Benchmark,2
+50T008,University Of Washington Med Ctr,Seattle,WA,10,-1,0,0,0,4,-1,Fully Benchmarkable,Below Benchmark,1
+213028,Encompass Health Rehab Hospital Of Salisbury,Salisbury,MD,3,-1,1,1,0,4,1,Fully Benchmarkable,Above Benchmark,1
+453042,Encompass Health Rehabilitation Hospital Of City,Fort Worth,TX,6,-1,0,1,-1,4,-1,Fully Benchmarkable,Below Benchmark,2
+33032,Encompass Health Valley Of The Sun Rehab Hospital,Glendale,AZ,9,-1,0,1,0,4,0,Fully Benchmarkable,At Benchmark,1
+23T254,Ascension Crittenton Hospital,Rochester,MI,5,-1,0,0,0,4,-1,Fully Benchmarkable,Below Benchmark,1

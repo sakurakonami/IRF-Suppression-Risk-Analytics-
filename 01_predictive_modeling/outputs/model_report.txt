@@ -1,0 +1,13 @@
+Features: ['pressure_ulcer_sir', 'falls_major_injury_sir', 'dtc_rs_rate_pct', 'ppr_obs_rate_pct']
+
+RF AUC: 0.9900
+CV AUC: 0.8870 +/- 0.1078
+
+              precision    recall  f1-score   support
+
+           0       0.98      1.00      0.99        50
+           1       1.00      0.50      0.67         2
+
+    accuracy                           0.98        52
+   macro avg       0.99      0.75      0.83        52
+weighted avg       0.98      0.98      0.98        52
